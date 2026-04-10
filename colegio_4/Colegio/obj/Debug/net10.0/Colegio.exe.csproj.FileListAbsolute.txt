@@ -1,0 +1,14 @@
+C:\Users\Lopez\OneDrive\Escritorio\TRABAJOS\UNIVERSIDAD\PROGRAMACION\colegio_4\Colegio\bin\Debug\net10.0\Colegio.exe.exe
+C:\Users\Lopez\OneDrive\Escritorio\TRABAJOS\UNIVERSIDAD\PROGRAMACION\colegio_4\Colegio\bin\Debug\net10.0\Colegio.exe.deps.json
+C:\Users\Lopez\OneDrive\Escritorio\TRABAJOS\UNIVERSIDAD\PROGRAMACION\colegio_4\Colegio\bin\Debug\net10.0\Colegio.exe.runtimeconfig.json
+C:\Users\Lopez\OneDrive\Escritorio\TRABAJOS\UNIVERSIDAD\PROGRAMACION\colegio_4\Colegio\bin\Debug\net10.0\Colegio.exe.dll
+C:\Users\Lopez\OneDrive\Escritorio\TRABAJOS\UNIVERSIDAD\PROGRAMACION\colegio_4\Colegio\bin\Debug\net10.0\Colegio.exe.pdb
+C:\Users\Lopez\OneDrive\Escritorio\TRABAJOS\UNIVERSIDAD\PROGRAMACION\colegio_4\Colegio\obj\Debug\net10.0\Colegio.exe.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lopez\OneDrive\Escritorio\TRABAJOS\UNIVERSIDAD\PROGRAMACION\colegio_4\Colegio\obj\Debug\net10.0\Colegio.exe.AssemblyInfoInputs.cache
+C:\Users\Lopez\OneDrive\Escritorio\TRABAJOS\UNIVERSIDAD\PROGRAMACION\colegio_4\Colegio\obj\Debug\net10.0\Colegio.exe.AssemblyInfo.cs
+C:\Users\Lopez\OneDrive\Escritorio\TRABAJOS\UNIVERSIDAD\PROGRAMACION\colegio_4\Colegio\obj\Debug\net10.0\Colegio.exe.csproj.CoreCompileInputs.cache
+C:\Users\Lopez\OneDrive\Escritorio\TRABAJOS\UNIVERSIDAD\PROGRAMACION\colegio_4\Colegio\obj\Debug\net10.0\Colegio.exe.dll
+C:\Users\Lopez\OneDrive\Escritorio\TRABAJOS\UNIVERSIDAD\PROGRAMACION\colegio_4\Colegio\obj\Debug\net10.0\refint\Colegio.exe.dll
+C:\Users\Lopez\OneDrive\Escritorio\TRABAJOS\UNIVERSIDAD\PROGRAMACION\colegio_4\Colegio\obj\Debug\net10.0\Colegio.exe.pdb
+C:\Users\Lopez\OneDrive\Escritorio\TRABAJOS\UNIVERSIDAD\PROGRAMACION\colegio_4\Colegio\obj\Debug\net10.0\Colegio.exe.genruntimeconfig.cache
+C:\Users\Lopez\OneDrive\Escritorio\TRABAJOS\UNIVERSIDAD\PROGRAMACION\colegio_4\Colegio\obj\Debug\net10.0\ref\Colegio.exe.dll
